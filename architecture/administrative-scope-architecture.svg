@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 530" role="img" aria-labelledby="title desc">
+<title id="title">Administrative unit scoped delegation</title>
+<desc id="desc">India Douglas holds Helpdesk Administrator assignments scoped to IT and Finance. Henry Dukes has no administrative unit membership and a password reset was denied.</desc>
+<defs><style>text{font-family:Arial,sans-serif;fill:#172b46}.heading{font-size:27px;font-weight:700}.sub{font-size:15px;fill:#526579}.label{font-size:19px;font-weight:700}.body{font-size:15px}.quiet{font-size:14px;fill:#526579}.white{fill:#fff}</style></defs>
+<rect width="1000" height="530" rx="18" fill="#f5f8fc"/>
+<text x="36" y="48" class="heading">Administrative unit scope</text><text x="36" y="75" class="sub">Delegated password administration • Observed assignments and denial</text>
+<rect x="300" y="100" width="400" height="90" rx="12" fill="#163452"/><text x="500" y="136" class="label white" text-anchor="middle">India Douglas</text><text x="500" y="165" class="body white" text-anchor="middle">Helpdesk Administrator</text>
+<path d="M500 190 V215 H182 V244 M500 215 V244" stroke="#428365" stroke-width="3" fill="none"/><path d="M500 215 H818 V244" stroke="#a45d58" stroke-width="3" stroke-dasharray="7 5" fill="none"/>
+<g fill="#e9f4ee" stroke="#579875"><rect x="36" y="244" width="292" height="184" rx="12"/><rect x="354" y="244" width="292" height="184" rx="12"/></g>
+<rect x="672" y="244" width="292" height="184" rx="12" fill="#fbeceb" stroke="#a45d58"/>
+<g text-anchor="middle"><text x="182" y="281" class="label">IT administrative unit</text><text x="500" y="281" class="label">Finance administrative unit</text><text x="818" y="281" class="label">Outside assigned units</text>
+<text x="182" y="310" class="body">Scoped role confirmed</text><text x="500" y="310" class="body">Scoped role confirmed</text><text x="818" y="310" class="body">Henry Dukes (HR)</text>
+<text x="182" y="354" class="body">Eligible password support*</text><text x="500" y="354" class="body">Eligible password support*</text><text x="818" y="354" class="body">No AU membership</text>
+<text x="182" y="387" class="quiet">Not retested in this lab</text><text x="500" y="387" class="quiet">Not retested in this lab</text><text x="818" y="387" class="label" style="fill:#9a443a">Password reset denied</text></g>
+<text x="36" y="471" class="quiet">*Subject to target user and other applicable role restrictions. No in-scope reset was retested.</text><text x="36" y="500" class="quiet">Evidence: E13 (roles), E14 (membership), E15 (denial).</text>
+</svg>

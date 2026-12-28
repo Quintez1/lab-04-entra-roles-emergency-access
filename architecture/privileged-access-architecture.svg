@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
+<title id="title">Privileged access architecture after remediation</title>
+<desc id="desc">Three retained Global Administrators, one removed personal account and a separate directory-scoped Reports Reader.</desc>
+<defs><style>text{font-family:Arial,sans-serif;fill:#172b46}.heading{font-size:27px;font-weight:700}.sub{font-size:15px;fill:#526579}.label{font-size:18px;font-weight:700}.body{font-size:15px}.quiet{font-size:14px;fill:#526579}.white{fill:#fff}.line{stroke:#7b91a8;stroke-width:2.5;fill:none}</style></defs>
+<rect width="1000" height="520" rx="18" fill="#f5f8fc"/>
+<text x="36" y="48" class="heading">Privileged access architecture</text><text x="36" y="75" class="sub">Microsoft Entra ID • Final observed configuration</text>
+<rect x="36" y="96" width="928" height="60" rx="10" fill="#163452"/><text x="500" y="132" class="label white" text-anchor="middle">Directory scope</text>
+<path d="M500 156 V178 H390 V196 M500 178 H860 V196" class="line"/>
+<rect x="36" y="196" width="700" height="246" rx="12" fill="#e9f4ee" stroke="#579875"/>
+<text x="56" y="227" class="label">Global Administrator</text><text x="712" y="227" class="quiet" text-anchor="end">3 retained</text>
+<g fill="#fff" stroke="#8abb9f"><rect x="56" y="246" width="210" height="88" rx="8"/><rect x="280" y="246" width="210" height="88" rx="8"/><rect x="504" y="246" width="210" height="88" rx="8"/></g>
+<g text-anchor="middle"><text x="161" y="276" class="label">Dedicated admin</text><text x="161" y="301" class="body">Lab administration</text><text x="385" y="276" class="label">Emergency 01</text><text x="385" y="301" class="body">Sign-in validated</text><text x="609" y="276" class="label">Emergency 02</text><text x="609" y="301" class="body">Sign-in validated</text></g>
+<rect x="56" y="352" width="658" height="66" rx="8" fill="#fff" stroke="#a45d58" stroke-dasharray="6 4"/><text x="76" y="379" class="label">Original personal account</text><text x="76" y="402" class="body" style="fill:#9a443a">Global Administrator assignment removed</text>
+<rect x="756" y="196" width="208" height="246" rx="12" fill="#e8f0fb" stroke="#7198c7"/>
+<text x="776" y="227" class="label">Reports Reader</text><rect x="776" y="246" width="168" height="88" rx="8" fill="#fff" stroke="#a7bbd6"/><text x="860" y="276" class="label" text-anchor="middle">Sally Davis</text><text x="860" y="301" class="body" text-anchor="middle">Sign-in reporting</text>
+<text x="776" y="375" class="quiet">Directory-wide</text><text x="776" y="398" class="quiet">reporting access</text>
+<text x="36" y="478" class="label">2 baseline → 4 peak → 3 final</text><text x="964" y="478" class="sub" text-anchor="end">25% fewer than peak</text>
+<text x="36" y="503" class="quiet">Evidence: E01–E12 • Emergency sign-in identifiers omitted</text>
+</svg>
