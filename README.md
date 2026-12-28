@@ -1,6 +1,7 @@
 # Lab 4: Microsoft Entra ID: Roles & Administrators
 
-**Author:** Quintez Pearson|
+**Author:** Quintez Pearson
+
 **Focus:** Identity and Access Management (IAM), privileged access governance, least privilege and role-based access control (RBAC)
 
 ## Project overview
